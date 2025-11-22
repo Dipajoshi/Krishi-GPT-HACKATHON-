@@ -8,7 +8,7 @@ import Sammyimg from '../../assets/sammyPic.jpg';
 const teamMembers = [
       {
     name: 'Sameer Bhatt',
-    role: 'UI/UX Designer & System Analyst',
+    role: 'System Analyst',
     desc: 'Blends system architecture with thoughtful design for smooth product performance.',
     image: Sammyimg,
     socials: {
@@ -19,7 +19,7 @@ const teamMembers = [
   },
   { 
     name: 'Dipa Joshi',
-    role: 'Frontend Developer ',
+    role: 'UI/UX Designer & Frontend Developer ',
     desc: 'Designs clean, user-centric interfaces and crafts responsive frontend architecture.',
     image: Dipaimg,
     socials: {
@@ -30,7 +30,7 @@ const teamMembers = [
   },
   {
     name: 'Dipak Raj Giri',
-    role: 'FullStack Developer & AI Engineer',
+    role: 'Backend Developer & AI Engineer',
     desc: 'Develops APIs and machine learning models for smart crop prediction and decision support.',
     image: Dipakimg,
     socials: {
